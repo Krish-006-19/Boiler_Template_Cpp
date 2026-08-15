@@ -2,6 +2,9 @@
 using namespace std;
 using ll = long long;
 using vll = vector<ll>;
+using vllp = vector<pair<ll,ll>>;
+using vclp = vector<pair<char,ll>>;
+using vs = vector<string>;
 #define fo(i,n) for(ll i=0;i<n;i++)
 #define of(i,n) for(ll i=n-1;i>=0;i--)
 #define forn(i,n) for(ll i=0;i<n-1;i++)
