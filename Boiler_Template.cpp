@@ -1,6 +1,8 @@
 #include <bits/stdc++.h>
 using namespace std;
 using ll = long long;
+using pll = pair<ll,ll>;
+using pcl = pair<char,ll>;
 using vll = vector<ll>;
 using vllp = vector<pair<ll,ll>>;
 using vclp = vector<pair<char,ll>>;
