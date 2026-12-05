@@ -8,6 +8,8 @@ using vllp = vector<pair<ll,ll>>;
 using vclp = vector<pair<char,ll>>;
 using vs = vector<string>;
 #define fo(i,n) for(ll i=0;i<n;i++)
+#define MEM(dp, val) memset(dp, val, sizeof(dp))
+#define SET(dp) memset(dp, -1, sizeof(dp))
 #define of(i,n) for(ll i=n-1;i>=0;i--)
 #define forn(i,n) for(ll i=0;i<n-1;i++)
 #define forp(i,n) for(ll i=1;i<n;i++)
@@ -28,10 +30,12 @@ int main() {
 
 	while(t--) solve();
 }
+
+ll dp[100009];
 ll helper() {
-    
+	
 }
 
 void solve() {
-    
+	
 }
